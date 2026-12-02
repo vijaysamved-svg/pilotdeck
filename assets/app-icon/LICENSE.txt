@@ -1,0 +1,2 @@
+The pilotdeck app icon files in this folder (and the web favicon) are original artwork made for DeskPilot Studio by
+make_icons.py, replacing the upstream icon. Licensed under either of Apache-2.0 or MIT, at your option.

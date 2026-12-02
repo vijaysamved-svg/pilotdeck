@@ -1,0 +1,11 @@
+kind = "app"
+categories = ["Office"]
+icon = "assets/app-icon/hicolor/256x256/apps/com.deskpilot.pilotdeck.png"
+
+[linux.x86_64]
+asset = "pilotdeck-{version}-linux-x86_64.tar.gz"
+exec = "pilotdeck-{version}-linux-x86_64/bin/pilotdeck"
+
+[linux.aarch64]
+asset = "pilotdeck-{version}-linux-aarch64.tar.gz"
+exec = "pilotdeck-{version}-linux-aarch64/bin/pilotdeck"

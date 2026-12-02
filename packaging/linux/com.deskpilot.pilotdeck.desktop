@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=PilotDeck
+GenericName=Presentation
+Comment=Create and present slide decks
+Exec=pilotdeck %F
+TryExec=pilotdeck
+Icon=com.deskpilot.pilotdeck
+Terminal=false
+StartupNotify=true
+StartupWMClass=com.deskpilot.pilotdeck
+Categories=Office;Presentation;
+MimeType=application/x-pilotdeck;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.openxmlformats-officedocument.presentationml.template;application/vnd.openxmlformats-officedocument.presentationml.slideshow;application/vnd.ms-powerpoint;
+Keywords=presentation;slides;slide show;deck;pptx;keynote;powerpoint;

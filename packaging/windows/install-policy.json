@@ -1,0 +1,81 @@
+{
+  "id": "pilotdeck",
+  "name": "PilotDeck",
+  "upgradeCode": "6F9C69E7-7825-40D2-BF26-C274DA676425",
+  "sources": [
+    "pilotdeck.wxs"
+  ],
+  "icon": "assets/app-icon/pilotdeck.ico",
+  "localization": [],
+  "extensions": [
+    "UI"
+  ],
+  "payloads": [
+    "NOTICE",
+    "pilotdeck-cli.exe",
+    "pilotdeck.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe",
+      "FriendlyAppName",
+      "PilotDeck"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe\\shell\\open\\command",
+      "",
+      "\"[#PilotdeckExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe\\SupportedTypes",
+      ".pilotdeck",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe\\SupportedTypes",
+      ".pptx",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe\\SupportedTypes",
+      ".potx",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotdeck.exe\\SupportedTypes",
+      ".ppsx",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.pptx\\OpenWithProgids",
+      "PilotDeck.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.potx\\OpenWithProgids",
+      "PilotDeck.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.ppsx\\OpenWithProgids",
+      "PilotDeck.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\pilotdeck.exe",
+      "",
+      "[#PilotdeckExe]"
+    ]
+  ],
+  "mode": "dualScope"
+}

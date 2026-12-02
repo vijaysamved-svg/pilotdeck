@@ -1,0 +1,58 @@
+# DeskPilot Studio: build pilotdeck for Windows (x64), then run its tests. The upstream workflows are kept,
+# switched off, in .github/upstream-workflows-disabled.
+name: Build pilotdeck (Windows)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 240
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build
+        run: cargo build --release --locked -p pilotdeck -p pilotdeck-cli
+      - name: Collect files
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item target/release/pilotdeck.exe, target/release/pilotdeck-cli.exe, LICENSE-MIT, LICENSE-APACHE, NOTICE, README.md dist/
+          if (Test-Path ATTRIBUTION.md) { Copy-Item ATTRIBUTION.md dist/ }
+          if (Test-Path docs) { Copy-Item -Recurse docs dist/docs }
+          Get-ChildItem dist | Format-Table Name, Length
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilotdeck-windows-x64
+          path: dist/
+          retention-days: 30
+
+  tests:
+    needs: windows
+    runs-on: windows-latest
+    timeout-minutes: 240
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: tests
+      - name: Run the tests
+        run: cargo test --locked -p pilotdeck-engine -p pilotdeck-ui-egui --no-fail-fast

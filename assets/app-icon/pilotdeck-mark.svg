@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgb(40, 52, 140)"/><stop offset="1" stop-color="rgb(18, 160, 170)"/></linearGradient></defs>
+<rect x="40" y="40" width="944" height="944" rx="220" fill="url(#g)"/>
+<text x="472" y="660" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="520" fill="#fff" text-anchor="middle">Dk</text>
+<polygon points="820,95 849.4,170.6 925,200 849.4,229.4 820,305 790.6,229.4 715,200 790.6,170.6" fill="rgb(255, 210, 90)"/>
+<rect x="200" y="760" width="624" height="40" rx="20" fill="#fff" fill-opacity=".67"/>
+</svg>

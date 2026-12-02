@@ -1,0 +1,18 @@
+[package]
+name = "pilotdeck-format"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PilotDeck native file format (.pilotdeck: zip of a JSON manifest plus media) and outline text import/export"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-deckcraft-format = { workspace = true }
+craft-rtf = { workspace = true }
+pilotdeck-model = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+zip = { workspace = true }

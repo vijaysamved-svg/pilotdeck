@@ -1,0 +1,39 @@
+[package]
+name = "pilotdeck-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PilotDeck engine: sessions, undo history, selection, the command registry every frontend dispatches through, and pointer tools"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-mime = { workspace = true }
+pilotdeck-geom = { workspace = true }
+pilotdeck-color = { workspace = true }
+pilotdeck-model = { workspace = true }
+pilotdeck-fonts = { workspace = true }
+pilotdeck-text = { workspace = true }
+pilotdeck-render = { workspace = true }
+pilotdeck-pdf = { workspace = true }
+pilotdeck-format = { workspace = true }
+pilotdeck-pptx = { workspace = true }
+pilotdeck-ppt = { workspace = true }
+pilotdeck-media = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+i_overlay = { workspace = true }
+thiserror = { workspace = true }
+log = { workspace = true }
+image = { workspace = true }
+chrono = { workspace = true }
+
+[dev-dependencies]
+pilotdeck-anim = { workspace = true }
+zip = { workspace = true }
+
+# The browser clock for comment timestamps (wasm has no std::time::SystemTime).
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+js-sys = "0.3"
+
