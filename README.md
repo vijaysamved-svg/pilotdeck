@@ -3,6 +3,10 @@
 <h1 align="center">PilotDeck</h1>
 <p align="center"><b>Presentations: slides, layouts, animations, slide shows and PPTX.</b><br>Part of <b>DeskPilot Studio</b>, the one dashboard for every creative and office tool.</p>
 
+<p align="center"><img src="docs/deskpilot/screenshot.png" alt="PilotDeck running in DeskPilot Studio" width="900"></p>
+
+*PilotDeck built from this repository and running on Windows (our own screenshot).*
+
 ## What it is
 
 PilotDeck is one of the engines of **DeskPilot Studio**. In the Studio it backs the **Design (slides)** editor: the Studio's
