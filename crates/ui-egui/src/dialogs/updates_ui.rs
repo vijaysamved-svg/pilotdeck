@@ -148,8 +148,8 @@ mod tests {
         let mut h = crate::test_harness::harness(pilotdeck_engine::Session::new(), crate::Services::default());
         let ctx = h.ctx.clone();
         let app = h.state_mut();
-        assert!(app.updates_rt.stable_services, "the test binary is a stable launch");
-        app.updates_rt.stable_services = false;
+        // DeskPilot Studio: every launch is like Nightly here; the online updater never runs.
+        assert!(!app.updates_rt.stable_services, "the stable updater is off in DeskPilot Studio");
         assert_eq!(request_check(app), Err(NIGHTLY_UPDATES.to_string()));
         assert!(!app.updates_rt.check_requested, "a refused check must not be queued");
         assert_eq!(offer(app, "v99.0.0"), Err(NIGHTLY_UPDATES.to_string()));
@@ -167,7 +167,7 @@ mod tests {
     /// The identity is sampled when the UI state is built, so the answer cannot drift later.
     #[test]
     fn the_updater_reads_the_launch_identity_once() {
-        assert_eq!(Runtime::default().stable_services, crate::os_window::stable_services_allowed());
+        assert!(!Runtime::default().stable_services, "DeskPilot Studio: no online updater");
         assert_eq!(crate::os_window::identity(), crate::os_window::LaunchIdentity::Stable);
     }
 }
