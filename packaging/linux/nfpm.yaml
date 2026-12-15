@@ -14,7 +14,7 @@ section: editors
 priority: optional
 maintainer: ${PILOTDECK_MAINTAINER}
 vendor: Learning Machines LLC
-homepage: https://github.com/storytold/deckcraft
+homepage: https://github.com/vijaysamved-svg/pilotdeck
 license: MIT OR Apache-2.0
 description: |-
   Open-source, native presentation app that works the way PowerPoint users

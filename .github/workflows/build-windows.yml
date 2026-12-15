@@ -22,9 +22,9 @@ jobs:
       CARGO_TERM_COLOR: always
       CARGO_INCREMENTAL: "0"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fonts the app builds in (the font pack upstream pins; build time only)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: storytold/craft-fonts
           ref: 37827adc41fd165f9a9234ac40f94dbad353aa69
@@ -60,9 +60,9 @@ jobs:
       # Windows gives threads a 1 MB stack; the tests expect Linux's 8 MB
       RUST_MIN_STACK: "8388608"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fonts the app builds in (the font pack upstream pins; build time only)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: storytold/craft-fonts
           ref: 37827adc41fd165f9a9234ac40f94dbad353aa69

@@ -13,8 +13,8 @@
 
     <Icon Id="PilotdeckIcon.ico" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="PilotdeckIcon.ico" />
-    <Property Id="ARPURLINFOABOUT" Value="https://github.com/storytold/deckcraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/storytold/deckcraft" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/vijaysamved-svg/pilotdeck" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/vijaysamved-svg/pilotdeck" />
     <Property Id="ARPHELPLINK" Value="https://github.com/storytold" />
 
     <StandardDirectory Id="ProgramFiles6432Folder">

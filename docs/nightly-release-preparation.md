@@ -8,7 +8,7 @@ automatic dispatch transport yet. The installed policy
 Its `producer_workflow_id` is `nightly.yml`'s registration on `main`:
 
 ```bash
-gh api repos/storytold/pilotdeck/actions/workflows/nightly.yml --jq .id
+gh api repos/vijaysamved-svg/pilotdeck/actions/workflows/nightly.yml --jq .id
 ```
 
 The callers pass no platform secrets. The unsigned reusable caller's maximum OIDC/attestation
@@ -70,8 +70,8 @@ Read on 2026-11-24, with `producer_workflow_id` filled on 2026-11-25; re-read an
 
 | Field | Value | Source |
 |---|---|---|
-| `repository_id` | `1408294296` | `gh api repos/storytold/pilotdeck --jq .id` |
-| `producer_workflow_id` | `429734568` | `gh api repos/storytold/pilotdeck/actions/workflows/nightly.yml --jq .id` on `main` |
+| `repository_id` | `1408294296` | `gh api repos/vijaysamved-svg/pilotdeck --jq .id` |
+| `producer_workflow_id` | `429734568` | `gh api repos/vijaysamved-svg/pilotdeck/actions/workflows/nightly.yml --jq .id` on `main` |
 | `producer_tooling_revision`, `signer_tooling_revision`, `producer_workflow_ref` | `be00e5cc…` (the exact-analysis admission, #371 after #370 and #369, following #364 on #363) | The callers' pin |
 | `manual_actors` / `automatic_signer_actors` | the five release managers / `[]` | release-managers team (id 19837241) members who can push; equals the producer caller's `manual-actors` |
 | `max_age_seconds`, `max_artifact_bytes` | `86400`, `2147483648` | Go-live checklist |
