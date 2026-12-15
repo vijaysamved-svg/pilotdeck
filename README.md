@@ -16,7 +16,7 @@ through its command line and MCP server (`pilotdeck-cli mcp`), so every menu com
 ## How it is different from the original
 
 - **Our name, icon and look.** No upstream names or logos (their brand licence requires this for modified versions).
-- **Works offline.** No Discord, website, feedback or "more apps" links, no online update check, no online
+- **Works offline.** No community, website, feedback or "more apps" links, no online update check, no online
   plugin or model downloads. It never contacts the original authors' services.
 - **Updated with DeskPilot Studio**, not from an online release feed.
 - **Tested on every change**: the upstream test suite runs on Windows for each commit, updated where we changed behaviour.

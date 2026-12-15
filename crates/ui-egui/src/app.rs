@@ -593,8 +593,8 @@ impl SlideApp {
 
     /// Opens a URL after the shell's controls have finished the pass.
     pub fn open_url(&mut self, url: &str) {
-        if url.is_empty() || url.contains("github.com/storytold") || url.contains("discord") {
-            return; // DeskPilot Studio: upstream pages and community links never open
+        if url.is_empty() || url.contains("github.com/storytold") {
+            return; // DeskPilot Studio: upstream pages never open
         }
         self.pending_urls.push(url.to_owned());
     }
