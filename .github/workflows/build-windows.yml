@@ -26,7 +26,7 @@ jobs:
       - name: Fonts the app builds in (the font pack upstream pins; build time only)
         uses: actions/checkout@v5
         with:
-          repository: storytold/craft-fonts
+          repository: vijaysamved-svg/craft-fonts
           ref: 37827adc41fd165f9a9234ac40f94dbad353aa69
           path: craft-fonts
       - name: Point the build at the fonts
@@ -64,7 +64,7 @@ jobs:
       - name: Fonts the app builds in (the font pack upstream pins; build time only)
         uses: actions/checkout@v5
         with:
-          repository: storytold/craft-fonts
+          repository: vijaysamved-svg/craft-fonts
           ref: 37827adc41fd165f9a9234ac40f94dbad353aa69
           path: craft-fonts
       - name: Point the build at the fonts
